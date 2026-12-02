@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Class Timetable</title>
+</head>
+
+<body bgcolor="white">
+
+<center>
+
+<h1 style="color:#483D8B;">
+    PSGR KRISHNAMMAL COLLEGE FOR WOMEN
+</h1>
+
+<h2 style="color:#315B7D;">
+    <u>DEPARTMENT OF COMPUTER SCIENCE</u>
+</h2>
+
+<h3 style="color:#6A4C93;">
+    III B.Sc Computer Science
+</h3>
+
+<table border="2" cellpadding="10" cellspacing="4"
+       style="border-color:#8B83A8;">
+
+<tr bgcolor="#D8CCF0">
+    <th>Day Order/Timing</th>
+    <th>12:50 - 1:40</th>
+    <th>1:40 - 2:30</th>
+    <th>2:30 - 2:50</th>
+    <th>2:50 - 3:40</th>
+    <th>3:40 - 4:30</th>
+    <th>4:30 - 5:20</th>
+</tr>
+
+<tr align="center">
+    <th>I</th>
+    <td colspan="2" bgcolor="#FFD6BA"><b>Project Out</b></td>
+    <td rowspan="6" bgcolor="#FFF1A8">Break</td>
+    <td bgcolor="#C8EBD4">ST</td>
+    <td bgcolor="#BDE0FE">FSWD</td>
+    <td bgcolor="#DCC6F5">AI/IOT</td>
+</tr>
+
+<tr align="center">
+    <th>II</th>
+    <td bgcolor="#C8EBD4">ST</td>
+    <td bgcolor="#BDE0FE">FSWD</td>
+    <td bgcolor="#F8CDE0">Project In</td>
+    <td bgcolor="#FFCDB2">SBS:UI/UX</td>
+    <td bgcolor="#DCC6F5">AI/IOT</td>
+</tr>
+
+<tr align="center">
+    <th>III</th>
+    <td bgcolor="#DCC6F5">AI/IOT</td>
+    <td bgcolor="#F8CDE0">Project In</td>
+    <td colspan="3" bgcolor="#BDE0FE">
+        <b>FSWD LAB-LAB</b>
+    </td>
+</tr>
+
+<tr align="center">
+    <th>IV</th>
+    <td colspan="2" bgcolor="#FFD6BA"><b>Project Out</b></td>
+    <td bgcolor="#C8EBD4">ST</td>
+    <td bgcolor="#DCC6F5">AI/IOT</td>
+    <td bgcolor="#BDE0FE">FSWD</td>
+</tr>
+
+<tr align="center">
+    <th>V</th>
+    <td bgcolor="#C8EBD4">ST</td>
+    <td bgcolor="#DCC6F5">AI/IOT</td>
+    <td bgcolor="#BDE0FE">FSWD</td>
+    <td colspan="2" bgcolor="#FFCDB2">
+        <b>SBS:UI/UX LAB</b>
+    </td>
+</tr>
+
+<tr align="center">
+    <th>VI</th>
+    <td colspan="2" bgcolor="#BDE0FE">
+        <b>FSWD LAB-LAB</b>
+    </td>
+    <td bgcolor="#C8EBD4">ST</td>
+    <td bgcolor="#BDE0FE">FSWD</td>
+    <td bgcolor="#F8CDE0">Project IN</td>
+</tr>
+
+</table>
+
+</center>
+
+</body>
+</html>
